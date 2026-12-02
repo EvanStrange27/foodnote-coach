@@ -1,0 +1,4 @@
+cryptography>=43
+qrcode>=7.4
+markdown-it-py>=4,<5
+tzdata; sys_platform == "win32"

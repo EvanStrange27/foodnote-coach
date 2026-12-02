@@ -1,0 +1,36 @@
+# Runtime data, service credentials and local identities
+/private/
+.env
+.env.*
+api-key*.txt
+*xunji-all-skills*.md
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.mobileprovision
+*.mobileProvision
+*.cer
+*.keychain*
+*.ipa
+*.zip
+*.log
+pairing*.svg
+pairing*.txt
+
+# Local tools and builds
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+build/
+dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store

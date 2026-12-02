@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="ground" x2="0.85" y2="1">
+      <stop stop-color="#101011"/><stop offset="1" stop-color="#28282b"/>
+    </linearGradient>
+    <linearGradient id="ivory" x2="0.65" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#e7e7e8"/>
+    </linearGradient>
+    <path id="upper" d="M562 160 Q568 145 584 149 L649 166 Q665 170 657 189 L348 833 Q343 844 331 840 L314 834 Q305 830 309 819 Z"/>
+    <path id="lower" d="M725 193 Q731 177 747 183 L807 204 Q822 210 813 225 L417 858 Q411 870 399 865 L384 858 Q374 853 381 842 Z"/>
+  </defs>
+  <path fill="url(#ground)" d="M0 0h1024v1024H0z"/>
+  <g fill="#08080a" opacity=".62" transform="translate(4 12)"><use xlink:href="#upper"/><use xlink:href="#lower"/></g>
+  <g fill="url(#ivory)"><use xlink:href="#upper"/><use xlink:href="#lower"/></g>
+</svg>

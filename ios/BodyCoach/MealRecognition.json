@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["items"],
+  "properties": {
+    "items": {"type": "array", "items": {"$ref": "#/$defs/food"}}
+  },
+  "$defs": {
+    "food": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "source", "grams", "count", "unit", "note", "labelID", "printed"],
+      "properties": {
+        "name": {"type": ["string", "null"]},
+        "source": {"type": "string", "enum": ["food", "package"]},
+        "grams": {"type": ["number", "null"]},
+        "count": {"type": ["number", "null"]},
+        "unit": {"type": ["string", "null"]},
+        "note": {"type": ["string", "null"]},
+        "labelID": {"type": ["string", "null"]},
+        "printed": {"anyOf": [{"$ref": "#/$defs/table"}, {"type": "null"}]}
+      }
+    },
+    "table": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["basis", "basisAmount", "basisGrams", "measures", "photoIndex", "box", "rows"],
+      "properties": {
+        "basis": {"enum": ["grams", "ml", "serving", null], "type": ["string", "null"]},
+        "basisAmount": {"type": ["number", "null"]},
+        "basisGrams": {"type": ["number", "null"]},
+        "measures": {"type": "array", "items": {"$ref": "#/$defs/measure"}},
+        "photoIndex": {"type": ["integer", "null"]},
+        "box": {"anyOf": [{"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4}, {"type": "null"}]},
+        "rows": {"type": "array", "items": {"$ref": "#/$defs/row"}}
+      }
+    },
+    "measure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "grams"],
+      "properties": {"name": {"type": "string"}, "grams": {"type": "number"}}
+    },
+    "row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "key", "amount", "unit", "nrv"],
+      "properties": {
+        "name": {"type": "string"},
+        "key": {"type": ["string", "null"], "enum": ["energy", "protein", "fat", "carb", "saturatedFat", "transFat", "sugar", "sodium", "fiber", null]},
+        "amount": {"type": ["number", "null"]},
+        "unit": {"type": ["string", "null"]},
+        "nrv": {"type": ["number", "null"]}
+      }
+    }
+  }
+}

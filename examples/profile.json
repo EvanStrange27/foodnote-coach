@@ -1,0 +1,13 @@
+{
+  "coaching": {
+    "exercise_card_guidance": true,
+    "program": {
+      "start": "2020-01-01",
+      "templates": {
+        "推": [{"name": "杠铃卧推", "unit": "kg", "weight": 10, "sets": 2, "reps": 8, "upper": 12, "rest": 90, "increment": 2.5}],
+        "拉": [{"name": "宽距高位下拉", "unit": "kg", "weight": 10, "sets": 2, "reps": 8, "upper": 12, "rest": 90, "increment": 2.5}],
+        "腿": [{"name": "哑铃保加利亚蹲", "unit": "kg", "weight": 2, "sets": 2, "reps": 8, "upper": 12, "rest": 90, "increment": 1}]
+      }
+    }
+  }
+}
