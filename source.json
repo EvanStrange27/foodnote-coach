@@ -1,0 +1,38 @@
+{
+  "name": "FoodNote Coach",
+  "identifier": "org.foodnote.coach.source",
+  "sourceURL": "https://raw.githubusercontent.com/EvanStrange27/foodnote-coach/updates/source.json",
+  "website": "https://github.com/EvanStrange27/foodnote-coach",
+  "apps": [
+    {
+      "name": "食记 · FoodNote",
+      "bundleIdentifier": "org.foodnote.coach",
+      "developerName": "FoodNote Coach",
+      "localizedDescription": "Review photo-based meal drafts, reconcile HealthKit summaries and read your coaching reports. 简体中文界面。",
+      "iconURL": "https://raw.githubusercontent.com/EvanStrange27/foodnote-coach/v1.4.2/ios/BodyCoach/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "buildVersion": "16",
+          "date": "2026-12-02T23:22:47+08:00",
+          "size": 1617379,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/EvanStrange27/foodnote-coach/releases/download/v1.4.2/FoodNote-unsigned.ipa"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.background-delivery"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "拍摄你这次要识别的餐食，或扫描你电脑上的配对码。",
+          "NSHealthShareUsageDescription": "读取你选择的每日营养、饮水、体重、睡眠、活动与训练心率，以便核对训记来源并在配对的电脑生成周报。",
+          "NSLocalNetworkUsageDescription": "连接你配对的电脑，发送健康摘要与营养标签，并下载健身教练的日报和周报。",
+          "NSPhotoLibraryAddUsageDescription": "将你在食记拍摄并选用的餐照保存到系统相册。"
+        }
+      }
+    }
+  ],
+  "news": []
+}
